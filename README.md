@@ -1,4 +1,4 @@
-# GoldenHour — Agentic Cashless Pre-Authorization Desk
+# GoldenHour - Agentic Cashless Pre-Authorization Desk
 
 **Discharge in minutes, not hours.** GoldenHour is a governed multi-agent desk that processes hospital **cashless
 pre-authorization requests** for a health insurer or TPA (third-party administrator) inside IRDAI's 1-hour mandate.
@@ -704,7 +704,7 @@ email, SMS), `case-c-full.png`, `case-c-model.png` ("What the model saw"), `land
 
 ## Project files
 
-`PROGRESS.md` (milestones, how to run, known issues) · `DECISIONS.md` (judgement calls made during the build) ·
+`PROGRESS.md` (milestones, how to run and known issues) · `DECISIONS.md` (judgement calls made during the build) ·
 `DEMO_SCRIPT.md` (5-minute click path and pitch notes) · `CLAUDE.md` (the build brief).
 
 ---
