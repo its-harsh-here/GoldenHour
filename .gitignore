@@ -1,0 +1,19 @@
+# secrets and local state
+.env
+# local SQLite folder at the repo root only (packs/*/data/ is source data and must be committed)
+/data/
+*.db
+*.db-wal
+*.db-shm
+*.tmp
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+# os / editors
+.DS_Store
+.idea/
+.vscode/
+node_modules/
